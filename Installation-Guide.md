@@ -1,3 +1,3 @@
 Welcome to the devflix-tv wiki!
 
-Install Java
+Read here to [Install Java](https://github.com/mylonasg88/devflix-tv/wiki/Install-Java)
