@@ -13,6 +13,8 @@ brew install openjdk@17
 
 # After installation, link it
 sudo ln -sfn /opt/homebrew/opt/openjdk@17/libexec/openjdk.jdk /Library/Java/JavaVirtualMachines/openjdk-17.jdk
+# OR this if first try did not work
+sudo ln -sfn $(brew --prefix)/opt/openjdk@17/libexec/openjdk.jdk /Library/Java/JavaVirtualMachines/openjdk-17.jdk
 ```
 
 ### Windows
@@ -37,7 +39,8 @@ sudo apt install openjdk-17-jdk
 Add to `~/.zshrc` or `~/.bash_profile`:
 
 ```
-export JAVA_HOME=$(/usr/libexec/java_home)
+# Add Java to path
+export JAVA_HOME=$(/usr/libexec/java_home -v 17)
 export PATH=$JAVA_HOME/bin:$PATH
 ```
 
@@ -53,6 +56,8 @@ export PATH=$JAVA_HOME/bin:$PATH
 
 
 ## 3. Verify Installation
+`source ~/.zshrc`
+
 ```bash
 java -version
 javac -version
